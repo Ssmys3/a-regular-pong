@@ -1,0 +1,31 @@
+# Pong Game
+
+Pong is a classic two-player arcade game made with Python and the `turtle` module. Each player controls a paddle and tries to prevent the ball from leaving their side of the screen. A player earns a point when the opponent misses the ball. The current score is shown at the top of the game window, and a bounce sound plays during the game.
+
+## Controls
+
+| Player | Up | Down |
+| --- | --- | --- |
+| Player A | `W` | `S` |
+| Player B | `Up Arrow` | `Down Arrow` |
+
+## How to run
+
+Run the game with Python:
+
+```bash
+python pong.py
+```
+
+Make sure that `bounce.wav` is in the same folder as `pong.py`.
+
+## Future features
+
+- Faster ball speed after successful hits.
+- Different ball angles based on paddle contact.
+- Power-ups, such as larger paddles, slower time, and multiple balls.
+- Single-player mode with an AI opponent.
+- Difficulty settings for the AI.
+- A winning score, game-over screen, and restart button.
+- Better visual effects, sounds, and music.
+- New arenas and obstacle-based game modes.
